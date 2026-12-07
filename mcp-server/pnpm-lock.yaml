@@ -201,7 +201,7 @@ importers:
     devDependencies:
       '@cfworker/json-schema':
         specifier: ^4.1.6
-        version: 4.1.6
+        version: 4.1.8
       '@modelcontextprotocol/server':
         specifier: ^2.4.0
         version: 2.4.0
@@ -257,8 +257,8 @@ packages:
   '@blazediff/core@1.10.0':
     resolution: {integrity: sha512-AOQff0zgR7cGsZL+4E7hVkmujoPUpm0J9xzWGWZj5wCjd3gmxESXAPfKyuzs93VdpQNFhHlBhfOjrcZ+XTERtQ==}
 
-  '@cfworker/json-schema@4.1.6':
-    resolution: {integrity: sha512-YzVGTHXf4bzlyAL5KAvHYCdNbbt6zM5cYkAgxqxQPDQM6aZ4ShIIN5yJ+6q7YeonnevxT8k/LmD2tJi/jOiKkg==}
+  '@cfworker/json-schema@4.1.8':
+    resolution: {integrity: sha512-VwbbNDbsYFimYnp9xSdm37HwWj8EAomlWWdPB37wzxUF6CREMB5jXvJB2+/EwLiOVmbyotefzWekLWCwVhMM8Q==}
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -1546,7 +1546,7 @@ snapshots:
 
   '@blazediff/core@1.10.0': {}
 
-  '@cfworker/json-schema@4.1.6': {}
+  '@cfworker/json-schema@4.1.8': {}
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
